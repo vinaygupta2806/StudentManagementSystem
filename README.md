@@ -66,7 +66,7 @@ StudentManagementSystem
 ## Clone Repository
 
 ```bash
-git clone https://github.com/vinaygupta2806/StudentManagementSysyem.git
+git clone https://github.com/vinaygupta2806/StudentManagementSystem.git
 ```
 
 ---
